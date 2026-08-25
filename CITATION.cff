@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use this laboratory, please cite it as below.
+type: software
+title: "Behavioral Finance and Experimental-Economics Laboratory"
+abstract: >-
+  Educational identities for reference-dependent value, probability
+  weighting versus loss aversion, the disposition effect, limits to
+  arbitrage, and experimental threats on constructed prospects and
+  counts. Not a laboratory trial or a brokerage tape.
+authors:
+  - family-names: Thomas
+    given-names: Pavanam
+    email: thomaspavanam@gmail.com
+license: MIT
+keywords:
+  - prospect theory
+  - reference dependence
+  - disposition effect
+  - experimental economics
+  - limits to arbitrage
+repository-code: "https://github.com/pavanamthomas/behavioral-finance-experimental-economics-lab"
+year: 2026
+copyright: "Copyright 2026 Dr. Pavanam Thomas"

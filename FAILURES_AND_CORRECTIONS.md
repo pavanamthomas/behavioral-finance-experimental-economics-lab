@@ -36,6 +36,6 @@
 
 **How it was detected.** Demand is a shift in the *measured choice*. The demo manufactures a +1 remaining-treated gap with a 0 full-sample mix, without touching the outcome instrument.
 
-**Repair.** `observed_diff` versus `would_have_been_diff`. Demand stays in the interview map as a different item (`BF-H-03`).
+**Repair.** `observed_diff` versus `would_have_been_diff`. Demand stays in `questions.md` as a different item (`BF-H-03`).
 
 **Regression.** `test_treatment_correlated_attrition_can_manufacture_a_star`.

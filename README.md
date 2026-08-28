@@ -1,5 +1,7 @@
 # Behavioral finance and experimental-economics laboratory
 
+[![CI](https://github.com/pavanamthomas/behavioral-finance-experimental-economics-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/pavanamthomas/behavioral-finance-experimental-economics-lab/actions)
+
 A CPT prediction without a stated reference is not a unique key. The same 50-50 around today's price is a loss-domain gamble under the purchase price and a mixed gamble under the spot. Linear expected utility of *changes* is indifferent at every reference. The ranking flip is the curvature and the kink, not the word "losses."
 
 This lab is that table, plus the objects next to it in the assessment corpus: probability weighting versus λ as a slogan, the disposition effect as a realisation pattern, performance-based capital that can widen a gap, overconfident turnover that hurts net returns, and experimental threats (multiple testing, treatment-correlated attrition) as arithmetic. Prospects and counts are constructed. I am not running a trial.
